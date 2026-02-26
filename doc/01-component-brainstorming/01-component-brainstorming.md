@@ -1,8 +1,8 @@
 # Portfolio Part 1: Component Brainstorming
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
-- **Due Date**: <!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
+- **Name**:Harley Li <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
+- **Dot Number**: li.15073<!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
+- **Due Date**:02/06/12:40 PM <!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
 
 ## Assignment Overview
 
@@ -52,7 +52,7 @@ to the tree diagram (you may remove this one as well):
 
 ## Assignment Learning Objectives
 
-<!-- TODO: read the assignment learning objectives then delete this comment -->
+
 
 Without learning objectives, there really is no clear reason why a particular
 assessment or activity exists. Therefore, to be completely transparent, here is
@@ -211,57 +211,65 @@ will likely refine your design to make your implementation easier to use.
 
 > Please use this section to share your designs.
 
-- Component Design #1: <!-- TODO: give component a name then delete this comment -->
-  - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
-  - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
-  - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+- Component Design #1: InformationEntry<!-- TODO: give component a name then delete this comment -->
+  - **Description**: This component represents a single piece of published information along with essential metadata such as content, author, and timestamp.
+    -
+  - **Kernel Methods**: createEntry, updateContent
+
+  - **Secondary Methods**:	getContent()
+		getAuthor() getTimestamp()
+
+
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
-    - Would this component be mutable? Answer and explain:
+    - Would this component be mutable? Answer and explain: I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
-      Answer and explain:
+      Answer and explain: I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Would this component need any enums or constants (e.g.,
-      `Program.Instruction`)? Answer and explain:
+      `Program.Instruction`)? Answer and explain: I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Can you implement your secondary methods using your kernel methods?
-      Answer, explain, and give at least one example:
+      Answer, explain, and give at least one example: I don't know
       - <!-- TODO: provide an argument then delete this comment -->
 
-- Component Design #2: <!-- TODO: give component a name then delete this comment -->
-  - **Description**:
+- Component Design #2: RevisionHistory
+<!-- TODO: give component a name then delete this comment -->
+  - **Description**:This component records all revisions made to a piece of information, allowing users to inspect how the content has changed over time
     - <!-- TODO: describe your component then delete this comment -->
-  - **Kernel Methods**:
+  - **Kernel Methods**: recordRevision, clearHistory
     - <!-- TODO: list kernel methods then delete this comment -->
-  - **Secondary Methods**:
+  - **Secondary Methods**:getRevisionCount()
+	,getRevisionTimeline()
+		,hasBeenEdited()
+
     - <!-- TODO: list secondary methods then delete this comment -->
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
-    - Would this component be mutable? Answer and explain:
+    - Would this component be mutable? Answer and explain:I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
-      Answer and explain:
+      Answer and explain:I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Would this component need any enums or constants (e.g.,
-      `Program.Instruction`)? Answer and explain:
+      `Program.Instruction`)? Answer and explain:I don't know
       - <!-- TODO: provide an argument then delete this comment -->
     - Can you implement your secondary methods using your kernel methods?
-      Answer, explain, and give at least one example:
+      Answer, explain, and give at least one example: I don't know
       - <!-- TODO: provide an argument then delete this comment -->
 
-- Component Design #3: <!-- TODO: give component a name then delete this comment -->
-  - **Description**:
+- Component Design #3:SourceEvidence <!-- TODO: give component a name then delete this comment -->
+  - **Description**: This component represents evidence or sources associated with a piece of information, enabling verification and cross-checking.
     - <!-- TODO: describe your component then delete this comment -->
-  - **Kernel Methods**:
+  - **Kernel Methods**: addSource, removeSource
     - <!-- TODO: list kernel methods then delete this comment -->
-  - **Secondary Methods**:
+  - **Secondary Methods**: 	hasSources()
+		,getSourceList()
+		,sourceCount()
     - <!-- TODO: list secondary methods then delete this comment -->
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
-    answer for each of the following questions):
+    answer for each of the following questions): I don't know
     - Would this component be mutable? Answer and explain:
       - <!-- TODO: provide an argument then delete this comment -->
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
@@ -299,13 +307,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
-## YYYY.MM.DD
+## 2026.02.06
 
 ### Added
 
-- Designed a <!-- insert name of component 1 here --> component
-- Designed a <!-- insert name of component 2 here --> component
-- Designed a <!-- insert name of component 3 here --> component
+- Designed  an InformationRecord component
+- Designed a ContentVerification component
+- Designed a SourceTracking component
 ```
 
 Here `YYYY.MM.DD` would be the date of your submission, such as 2024.04.21.
